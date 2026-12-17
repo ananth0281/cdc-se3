@@ -1,0 +1,1 @@
+{"args": {"data": "/home/g700901/ananth/wind/data/flights.zip", "params": "/home/g700901/ananth/wind/data/parameters.csv", "out": "/home/g700901/ananth/wind/results", "seeds": 5, "epochs": 80, "max_cases": 1500}, "seconds": 1592.089213848114, "device": "cpu"}
